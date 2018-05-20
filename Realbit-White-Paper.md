@@ -162,4 +162,5 @@ Realbit supports liquid voting. Every RAB owner, weighted by their RAB capacity,
 Note that RAB’s liquid voting is a tool to express community consensus, not one to form consensus. Before the votes, the community should use various communication channels to study the proposals in detail and form rough consensus.
 ## 8 Roadmap
 In the past four years, we have been dedicated to researching the development of real estate market. We find real estate is the largest class of assets and the main problem is illiquidity. The emerge of blockchain technology provides the possibility to improve liquidity. We have an ambitious execution plan and roadmap that started in 2017 Q4. We share with you this glimpse of our plans and we believe we are at the right time. However, with implementing change, the roadmap can be adjusted as needed.
+![](https://github.com/realbitio/Documentation/blob/master/images/Roadmap01.png)![](https://github.com/realbitio/Documentation/blob/master/images/Roadmap02.png)
 
