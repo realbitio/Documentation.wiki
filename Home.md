@@ -1,1 +1,1 @@
-Welcome to the whitepaper wiki!
+Welcome to the Realbit wiki!
