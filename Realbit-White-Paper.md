@@ -116,15 +116,15 @@ REALBIT is expected to support Baas (Blockchain as a service) API which provides
 ### 4.7 Smart Contract
 Realbit architecture consists of multiple contracts, each contract is responsible for a single type of microservices and each contract contains functions that the creation and modification of data.
 The following participants need to be involved in smart contracts
-• Buyer/Investor/Token holder
-• Seller (Property owner/Real estate developer/Land owner/Operator)
-• Notary or Government validator
-• Assessment firm
-• Real Inspector
-• Law firm
-• Escrow
-• Recording office/Title registry
-• Others
+• Buyer/Investor/Token holder   
+• Seller (Property owner/Real estate developer/Land owner/Operator)   
+• Notary or Government validator   
+• Assessment firm   
+• Real Inspector   
+• Law firm   
+• Escrow   
+• Recording office/Title registry   
+• Others   
 Listing smart contract is responsible for recording assets metadata on the blockchain; and RABs will be sent to Inspectors (i.e. real inspector, title registry, recording office) as reward.
 Tokenization smart contract is responsible for setting schemes (such as sales as whole, equity split sales, debt split sales, leasing, operation income sharing, etc) and covenant clauses (such as buying back, short term title transfer, long term title transfer, dividend, rental, etc).
 Underwriting smart contract is responsible for rating, setting initial price, bidding, calculating opening price, book keeping, SPV setting up, digital deed signing, title transferring, etc.
